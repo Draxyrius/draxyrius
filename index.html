@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Draxyrius | Linux Distribution</title>
+    <style>
+        /* CONFIGURAÇÕES GERAIS - Estética Cyberpunk/Terminal */
+        :root {
+            --bg-color: #050505; /* Preto quase absoluto */
+            --text-color: #e0e0e0; /* Cinza claro */
+            --primary-neon: #00ffff; /* Ciano Neon */
+            --secondary-teal: #008080; /* Seu Azul Petróleo favorito */
+            --matrix-green: #0f0; /* Verde Matrix para detalhes */
+        }
+
+        body {
+            background-color: var(--bg-color);
+            color: var(--text-color);
+            font-family: 'Courier New', Courier, monospace; /* Fonte monoespaçada estilo terminal */
+            margin: 0;
+            padding: 0;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* EFEITO DE SCANLINE (LINHAS DE TV ANTIGA) */
+        body::before {
+            content: " ";
+            display: block;
+            position: absolute;
+            top: 0;
+            left: 0;
+            bottom: 0;
+            right: 0;
+            background: linear-gradient(rgba(18, 16, 16, 0) 50%, rgba(0, 0, 0, 0.25) 50%), linear-gradient(90deg, rgba(255, 0, 0, 0.06), rgba(0, 255, 0, 0.02), rgba(0, 0, 255, 0.06));
+            z-index: 2;
+            background-size: 100% 2px, 3px 100%;
+            pointer-events: none;
+        }
+
+        /* HEADER E LOGO */
+        header {
+            padding: 2rem;
+            text-align: center;
+            border-bottom: 2px solid var(--secondary-teal);
+            box-shadow: 0 0 15px rgba(0, 128, 128, 0.5);
+        }
+
+        h1 {
+            font-size: 3rem;
+            margin: 0;
+            text-transform: uppercase;
+            letter-spacing: 5px;
+            color: var(--primary-neon);
+            text-shadow: 0 0 10px var(--secondary-teal), 0 0 20px var(--secondary-teal);
+        }
+
+        .subtitle {
+            color: var(--secondary-teal);
+            font-size: 1.2rem;
+            font-weight: bold;
+        }
+
+        /* CONTEÚDO PRINCIPAL */
+        main {
+            max-width: 800px;
+            margin: 4rem auto;
+            padding: 0 20px;
+            text-align: center;
+            position: relative;
+            z-index: 3;
+        }
+
+        p {
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+        }
+
+        /* BOTÃO DE AÇÃO */
+        .btn {
+            display: inline-block;
+            padding: 15px 30px;
+            background-color: transparent;
+            color: var(--primary-neon);
+            border: 2px solid var(--primary-neon);
+            text-decoration: none;
+            font-weight: bold;
+            text-transform: uppercase;
+            transition: 0.3s;
+            box-shadow: 0 0 10px rgba(0, 255, 255, 0.2);
+        }
+
+        .btn:hover {
+            background-color: var(--primary-neon);
+            color: var(--bg-color);
+            box-shadow: 0 0 20px rgba(0, 255, 255, 0.8);
+            cursor: pointer;
+        }
+
+        /* RODAPÉ */
+        footer {
+            margin-top: 4rem;
+            padding: 2rem;
+            text-align: center;
+            font-size: 0.9rem;
+            color: #666;
+            border-top: 1px solid #333;
+        }
+
+        .status {
+            color: var(--matrix-green);
+        }
+
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>DRAXYRIUS</h1>
+        <div class="subtitle">PROJECT_OS // V.1.0_ALPHA</div>
+    </header>
+
+    <main>
+        <p>
+            > Inicializando sistema...<br>
+            > Carregando módulos de liberdade...<br>
+            > Acesso concedido.
+        </p>
+
+        <p>
+            O <strong>Projeto Draxyrius</strong> é uma iniciativa focada em soberania digital e otimização de hardware. 
+            Construído sobre a robustez do Linux, desenhado para resistir à obsolescência programada.
+        </p>
+
+        <br>
+
+        <a href="#" class="btn">Em Breve - Roadmap</a>
+
+        <br><br><br>
+        
+        <p style="font-size: 0.8rem; color: #888;">
+            * Este site é uma prova de conceito e registro de propriedade intelectual.
+        </p>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Rodrigo da Costa Pereira. Todos os direitos reservados.</p>
+        <p>Status do Projeto: <span class="status">[DESENVOLVIMENTO ATIVO]</span></p>
+    </footer>
+
+</body>
+</html>
