@@ -5,26 +5,27 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Projeto Draxyrius | Linux Distribution</title>
     <style>
-        /* CONFIGURAÇÕES GERAIS - Estética Cyberpunk/Terminal */
+        /* CONFIGURAÇÕES GERAIS - Estética Cyberpunk V2.0 */
         :root {
-            --bg-color: #050505; /* Preto quase absoluto */
-            --text-color: #e0e0e0; /* Cinza claro */
-            --primary-neon: #00ffff; /* Ciano Neon */
-            --secondary-teal: #008080; /* Seu Azul Petróleo favorito */
-            --matrix-green: #0f0; /* Verde Matrix para detalhes */
+            --bg-color: #050505;
+            --text-color: #e0e0e0;
+            --primary-neon: #00ffff;
+            --secondary-teal: #008080;
+            --matrix-green: #0f0;
+            --alert-red: #ff3333;
         }
 
         body {
             background-color: var(--bg-color);
             color: var(--text-color);
-            font-family: 'Courier New', Courier, monospace; /* Fonte monoespaçada estilo terminal */
+            font-family: 'Courier New', Courier, monospace;
             margin: 0;
             padding: 0;
             line-height: 1.6;
             overflow-x: hidden;
         }
 
-        /* EFEITO DE SCANLINE (LINHAS DE TV ANTIGA) */
+        /* EFEITO DE SCANLINE */
         body::before {
             content: " ";
             display: block;
@@ -39,16 +40,39 @@
             pointer-events: none;
         }
 
-        /* HEADER E LOGO */
-        header {
-            padding: 2rem;
+        /* NAVEGAÇÃO */
+        nav {
+            background: rgba(0, 20, 20, 0.9);
+            padding: 1rem;
             text-align: center;
-            border-bottom: 2px solid var(--secondary-teal);
-            box-shadow: 0 0 15px rgba(0, 128, 128, 0.5);
+            border-bottom: 1px solid var(--secondary-teal);
+            position: sticky;
+            top: 0;
+            z-index: 10;
+        }
+
+        nav a {
+            color: var(--primary-neon);
+            text-decoration: none;
+            margin: 0 15px;
+            font-weight: bold;
+            text-transform: uppercase;
+            font-size: 0.9rem;
+        }
+
+        nav a:hover {
+            color: var(--matrix-green);
+            text-shadow: 0 0 8px var(--matrix-green);
+        }
+
+        /* HEADER */
+        header {
+            padding: 3rem 1rem;
+            text-align: center;
         }
 
         h1 {
-            font-size: 3rem;
+            font-size: 3.5rem;
             margin: 0;
             text-transform: uppercase;
             letter-spacing: 5px;
@@ -60,42 +84,52 @@
             color: var(--secondary-teal);
             font-size: 1.2rem;
             font-weight: bold;
+            margin-top: 10px;
         }
 
-        /* CONTEÚDO PRINCIPAL */
-        main {
+        /* SEÇÕES */
+        section {
             max-width: 800px;
-            margin: 4rem auto;
-            padding: 0 20px;
-            text-align: center;
+            margin: 3rem auto;
+            padding: 2rem;
+            border: 1px solid #222;
+            background: rgba(0, 0, 0, 0.6);
             position: relative;
             z-index: 3;
         }
 
-        p {
-            font-size: 1.1rem;
-            margin-bottom: 2rem;
+        h2 {
+            color: var(--matrix-green);
+            border-bottom: 1px dashed var(--secondary-teal);
+            padding-bottom: 10px;
         }
 
-        /* BOTÃO DE AÇÃO */
+        p { margin-bottom: 1.5rem; }
+
+        /* DESTAQUE PARA O SEMINÁRIO */
+        .seminario-box {
+            border-left: 4px solid var(--primary-neon);
+            padding-left: 20px;
+            background: rgba(0, 128, 128, 0.1);
+        }
+
+        /* BOTÕES */
         .btn {
             display: inline-block;
-            padding: 15px 30px;
+            padding: 10px 20px;
             background-color: transparent;
             color: var(--primary-neon);
-            border: 2px solid var(--primary-neon);
+            border: 1px solid var(--primary-neon);
             text-decoration: none;
-            font-weight: bold;
             text-transform: uppercase;
+            margin-top: 10px;
             transition: 0.3s;
-            box-shadow: 0 0 10px rgba(0, 255, 255, 0.2);
         }
 
         .btn:hover {
-            background-color: var(--primary-neon);
-            color: var(--bg-color);
-            box-shadow: 0 0 20px rgba(0, 255, 255, 0.8);
-            cursor: pointer;
+            background-color: var(--secondary-teal);
+            color: #fff;
+            box-shadow: 0 0 15px var(--secondary-teal);
         }
 
         /* RODAPÉ */
@@ -103,50 +137,66 @@
             margin-top: 4rem;
             padding: 2rem;
             text-align: center;
-            font-size: 0.9rem;
+            font-size: 0.8rem;
             color: #666;
             border-top: 1px solid #333;
         }
-
-        .status {
-            color: var(--matrix-green);
-        }
-
     </style>
 </head>
 <body>
 
+    <nav>
+        <a href="#missao">Missão</a>
+        <a href="#seminario">A Origem</a>
+        <a href="#downloads">Wallpapers</a>
+        <a href="https://github.com/Draxyrius/draxyrius/discussions" target="_blank">Fórum/Comunidade</a>
+    </nav>
+
     <header>
-        <h1>DRAXYRIUS</h1>
-        <div class="subtitle">PROJECT_OS // V.1.0_ALPHA</div>
+        <img src="logo.png" alt="Logo Draxyrius" style="max-width: 90%; height: auto; margin-bottom: 10px; filter: drop-shadow(0 0 10px rgba(0,255,255,0.3));">
+        <div class="subtitle">Soberania Digital // Hardware Livre</div>
     </header>
 
-    <main>
+    <section id="missao">
+        <h2>> MISSÃO DO PROJETO</h2>
         <p>
-            > Inicializando sistema...<br>
-            > Carregando módulos de liberdade...<br>
-            > Acesso concedido.
+            O <strong>Projeto Draxyrius</strong> nasce da necessidade urgente de combater a obsolescência programada. 
+            Em um mundo onde hardware funcional é descartado por imposição de software pesado, nós escolhemos o caminho inverso.
         </p>
-
         <p>
-            O <strong>Projeto Draxyrius</strong> é uma iniciativa focada em soberania digital e otimização de hardware. 
-            Construído sobre a robustez do Linux, desenhado para resistir à obsolescência programada.
+            Nossa missão é criar um sistema operacional que respeite o usuário, o hardware e o meio ambiente. 
+            Eficiência não é opcional, é sustentabilidade.
         </p>
+    </section>
 
-        <br>
+    <section id="seminario">
+        <h2>> A ORIGEM: Seminário de Práticas de Sustentabilidade</h2>
+        <div class="seminario-box">
+            <p>
+                <em>"A ideia que obrigou o nascimento do Draxyrius..."</em>
+            </p>
+            <p>
+                Este projeto é a materialização prática dos conceitos apresentados no Seminário de Sustentabilidade. 
+                Discutimos como a "Gordura de Software" (Bloatware) gera lixo eletrônico desnecessário e como o 
+                Código Aberto é uma ferramenta real para uma Economia Circular de eletrônicos.
+            </p>
+            <a href="#" class="btn">Ler Apresentação Completa (PDF)</a>
+        </div>
+    </section>
 
-        <a href="#" class="btn">Em Breve - Roadmap</a>
-
-        <br><br><br>
+    <section id="downloads">
+        <h2>> ARQUIVOS & WALLPAPERS</h2>
+        <p>Personalize seu ambiente com a estética Draxyrius.</p>
         
-        <p style="font-size: 0.8rem; color: #888;">
-            * Este site é uma prova de conceito e registro de propriedade intelectual.
-        </p>
-    </main>
+        <div style="border: 1px dashed #444; padding: 20px; text-align: center;">
+            <p>[GALERIA EM CONSTRUÇÃO]</p>
+            <p style="color: var(--secondary-teal)">Novos wallpapers Neon/Cyberpunk chegando...</p>
+        </div>
+    </section>
 
     <footer>
-        <p>&copy; 2025 Rodrigo da Costa Pereira. Todos os direitos reservados.</p>
-        <p>Status do Projeto: <span class="status">[DESENVOLVIMENTO ATIVO]</span></p>
+        <p>&copy; 2025 Rodrigo da Costa Pereira. Desenvolvido sob licença GPL.</p>
+        <p>Draxyrius é uma marca registrada (em processo).</p>
     </footer>
 
 </body>
