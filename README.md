@@ -1,16 +1,18 @@
-## Hi there 👋
+# Rodrigo da Costa (Draxyrius)
 
-<!--
-**Draxyrius/draxyrius** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor e mantenedor do **DRX OS**, projeto Linux livre contra o descarte, e da **Draxyrius Tecnologia**.
 
-Here are some ideas to get you started:
+O DRX OS nasceu para ajudar pessoas, escolas e ambientes de trabalho a manterem computadores vivos, livres de telemetria, travas comerciais e obsolescência forçada. A máquina mais verde é aquela que já existe.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Links principais
+
+- Site do DRX OS: https://draxyrius.github.io/
+- Repositório principal: https://github.com/Draxyrius/drx-os
+- Apoie o projeto: https://draxyrius.github.io/apoie/
+- Wallpapers: https://github.com/Draxyrius/drx-os/tree/main/wallpapers
+- Vídeos do dragão DRX: https://github.com/Draxyrius/drx-os/tree/main/media/videos
+- História do projeto: https://draxyrius.github.io/origens/
+
+## Foco atual
+
+Linux, infraestrutura, segurança, programação, ferramentas próprias e resgate de hardware legado para uso real em escritório e setor público.
