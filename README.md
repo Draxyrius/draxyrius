@@ -1,8 +1,10 @@
 # Rodrigo da Costa (Draxyrius)
 
-Desenvolvedor e mantenedor do **DRX OS**, projeto Linux livre contra o descarte, e da **Draxyrius Tecnologia**.
+Tecnólogo em Gestão Pública e entusiasta Linux, desenvolvedor e mantenedor do **DRX OS**, projeto de código aberto e livre utilizado contra o descarte precoce de máquinas funcionais, e criador da **Draxyrius Tecnologia**.
 
-O DRX OS nasceu para ajudar pessoas, escolas e ambientes de trabalho a manterem computadores vivos, livres de telemetria, exigências comerciais e obsolescência forçada. **"A máquina mais verde é aquela que já existe!"**
+O DRX OS nasceu para ajudar pessoas, escolas, repartições públicas e ambientes de trabalho a manterem seus computadores vivos, livres de telemetria, exigências comerciais de software e hardware e obsolescência forçada. 
+
+**"A máquina mais verde é aquela que já existe!"**
 
 ## Links principais
 
